@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Kshitija Chavan
 
-I am a student currently pursuing a certification course in **Masters in Data Science and Data Analytics**.  
+I am a student currently pursuing a certification course in ** Data Science and Data Analytics**.  
 I’m passionate about turning data into meaningful insights through analysis, visualization, and problem-solving.
 
 ---
